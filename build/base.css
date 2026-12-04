@@ -80,6 +80,11 @@ div.filename {
             content: "Page " counter(page) " of " counter(pages);
         }
     }
+
+    @page :first {
+        /* Keep the cover rule full-height when the table of contents balances early. */
+        background: linear-gradient(black, black) center 8mm / 1px calc(100% - 10.5mm) no-repeat;
+    }
 }
 
 /* 目次にページ数を付加する */
